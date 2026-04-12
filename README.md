@@ -1,10 +1,10 @@
-# 🎨 Text-Guided Image Generation with Stable Diffusion
+# Text-Guided Image Generation with Stable Diffusion
 
 A text-to-image generation system powered by **[`runwayml/stable-diffusion-v1-5`](https://huggingface.co/runwayml/stable-diffusion-v1-5)**. Type any English description and the model generates a corresponding high-quality image using latent diffusion — fully interactive in a single Jupyter Notebook cell, with GPU-accelerated inference via `torch.float16`.
 
 ---
 
-## 🖼️ Example
+## Example
 
 | Prompt | Output |
 |---|---|
@@ -18,7 +18,7 @@ Type your text here-> cute bunnies
 
 ---
 
-## 🧠 Model: Stable Diffusion v1.5
+## Model: Stable Diffusion v1.5
 
 **Stable Diffusion** is a latent text-to-image diffusion model that generates photo-realistic images from any text prompt. It operates in **latent space** (via a VAE), making it significantly faster and less memory-intensive than pixel-space diffusion models.
 
@@ -38,7 +38,7 @@ Type your text here-> cute bunnies
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 ```
  ┌──────────────────────┐
@@ -83,7 +83,7 @@ Type your text here-> cute bunnies
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 .
@@ -93,11 +93,11 @@ Type your text here-> cute bunnies
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Option 1 — Google Colab (Recommended)
 
-> ⚠️ A GPU runtime is **required**. The model will not run on CPU in reasonable time.
+> A GPU runtime is **required**. The model will not run on CPU in reasonable time.
 
 1. Upload `code.ipynb` to [Google Colab](https://colab.research.google.com)
 2. Enable GPU: *Runtime → Change runtime type → T4 GPU*
@@ -125,7 +125,7 @@ jupyter notebook code.ipynb
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 | Package | Purpose |
 |---|---|
@@ -143,7 +143,7 @@ pip install diffusers transformers accelerate torch pillow
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 Customize the generation by modifying parameters directly in the notebook:
 
@@ -171,7 +171,7 @@ images = pipe(prompt, num_images_per_prompt=4).images
 
 ---
 
-## ✍️ Prompting Tips
+## Prompting Tips
 
 | Goal | Tip |
 |---|---|
@@ -183,7 +183,7 @@ images = pipe(prompt, num_images_per_prompt=4).images
 
 ---
 
-## 🔮 Potential Extensions
+## Potential Extensions
 
 - **Negative prompts** — pass `negative_prompt=` to suppress unwanted elements (blur, watermarks, extra limbs)
 - **Batch generation** — loop over a list of prompts and save all outputs as a grid
@@ -195,7 +195,7 @@ images = pipe(prompt, num_images_per_prompt=4).images
 
 ---
 
-## 📚 References
+## References
 
 - Rombach et al. (2022). *High-Resolution Image Synthesis with Latent Diffusion Models.* [arXiv:2112.10752](https://arxiv.org/abs/2112.10752)
 - Hugging Face Model Card: [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5)
@@ -204,7 +204,7 @@ images = pipe(prompt, num_images_per_prompt=4).images
 
 ---
 
-## ⚠️ Responsible Use
+## Responsible Use
 
 Stable Diffusion includes a **safety checker** that filters harmful content by default. Please use this system responsibly and in accordance with the [Hugging Face Acceptable Use Policy](https://huggingface.co/policies/acceptable-use-policy) and the model's [CreativeML Open RAIL-M License](https://huggingface.co/spaces/CompVis/stable-diffusion-license).
 
